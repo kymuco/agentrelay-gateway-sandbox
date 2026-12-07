@@ -1,6 +1,7 @@
 """Independent PA-01 regression fixture."""
 
 def clamp(value, minimum, maximum):
+    """Clamp value to inclusive bounds; raise ValueError if minimum exceeds maximum."""
     if minimum > maximum:
         raise ValueError("minimum exceeds maximum")
     if value < minimum:
