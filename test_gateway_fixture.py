@@ -41,5 +41,11 @@ class SumSquaresTests(unittest.TestCase):
         self.assertEqual(sum_squares(iter([1, 2, 3])), 14)
 
 
+def load_tests(loader, tests, pattern):
+    from factory10_defect_checks import isolated_suite
+    tests.addTests(isolated_suite(loader))
+    return tests
+
+
 if __name__ == "__main__":
     unittest.main()
