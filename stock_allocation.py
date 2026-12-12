@@ -16,8 +16,8 @@ def allocate(stock, requests):
     accepted = []
     remaining = stock
     for index, quantity in enumerate(requests):
-        if quantity >= remaining:
-            break
+        if quantity > remaining:
+            continue
         accepted.append(index)
         remaining -= quantity
     return accepted, remaining
