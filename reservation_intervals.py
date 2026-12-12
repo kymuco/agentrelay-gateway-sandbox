@@ -11,4 +11,4 @@ def overlaps(start_a, end_a, start_b, end_b):
         raise ValueError("endpoints must be integers")
     if start_a >= end_a or start_b >= end_b:
         raise ValueError("interval must have positive duration")
-    return start_a <= end_b and start_b <= end_a
+    return start_a < end_b and start_b < end_a
